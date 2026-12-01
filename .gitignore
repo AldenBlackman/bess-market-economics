@@ -1,0 +1,12 @@
+# Downloaded market data (large; re-create with the pull scripts)
+prices_*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets and OS files
+.env
+.DS_Store
+~$*.xlsx
