@@ -5,7 +5,7 @@
 This project models three real utility-scale battery projects, one representative of each market, using real hourly prices from 2023–2025. A perfect-foresight dispatch optimizer feeds a 15-year after-tax cash-flow model (LCOS, NPV, IRR).
 
 *Dartmouth ENGS 174 (Energy Conversion), Fall 2026 · Alden Blackman with Emmanuel Olasoju*
-*Portfolio write-up: [journeys.dartmouth.edu/aldenblackman](https://journeys.dartmouth.edu/aldenblackman/portfolio/evaluating-utility-scale-battery-storage-in-ercot-caiso-and-iso-ne/)*
+*Portfolio write-up: [journeys.dartmouth.edu/aldenblackman](https://journeys.dartmouth.edu/aldenblackman/portfolio/evaluating-utility-scale-battery-storage-in-ercot-caiso-and-iso-ne/) · Final presentation: [slides (PDF)](docs/ENGS174_Battery_Markets.pdf)*
 
 | Project | Market | Size | Duration | Market design |
 |---|---|---|---|---|
@@ -40,6 +40,8 @@ src/
   fix_caiso_gaps.py        Re-fetch missing days from CAISO OASIS (it rate-limits heavily)
   dispatch.py              The daily perfect-foresight LP
   reproduce_dispatch.py    Re-run the optimizer on the stored prices and check the totals
+docs/
+  ENGS174_Battery_Markets.pdf       Final presentation slides
 models/
   battery_dispatch_data.xlsx        Hourly prices + optimizer decisions for every project-year
   battery_project_financials.xlsx   Cash-flow model: LCOS, NPV, IRR, scenarios, sensitivities
